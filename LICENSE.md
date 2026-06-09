@@ -1,4 +1,4 @@
-
+anime card clash Script smart offers the most advanced anime card clash Script, with auto-sell and no cooldown. Perfect for dominating any match.
 
 
 
